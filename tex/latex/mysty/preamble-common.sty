@@ -36,19 +36,9 @@
 \makeatother
 
 
-% ----- inline math comma spacing -----
-\makeatletter
-\begingroup
-\lccode`\~=`\,                        % , -> ~
-\lowercase{\endgroup
- \def~}{\mathpunct{\mathchar"613B}\;}  % content
- \mathcode`\,="8000                    % , -> active (macro)
-\makeatother
-
-
 % ----- siunitx -----
 \sisetup{
-  group-separator = {\mathchar"613B},
+  group-separator = {,},
   group-minimum-digits = 4
 }
 
